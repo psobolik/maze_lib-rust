@@ -1,4 +1,4 @@
-use crate::maze::coordinates::Coordinates;
+use crate::maze::Coordinates;
 
 /// Represents directions in a maze.
 #[derive(Copy, Clone, Debug, PartialEq)]

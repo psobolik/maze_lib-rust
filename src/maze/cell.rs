@@ -1,5 +1,4 @@
-use super::{cell_edge::CellEdge, direction::Direction};
-use crate::maze::coordinates::Coordinates;
+use crate::{CellEdge, Coordinates, Direction};
 use rand::Rng;
 
 /// Represents a cell in a maze, with coordinates and edges.
